@@ -4,4 +4,4 @@
 # requirements.txt.
 caldav~=3.7.0
 icalendar-searcher~=1.3.0
-recurring-ical-events~=3.8.2
+recurring-ical-events~=3.10.0
