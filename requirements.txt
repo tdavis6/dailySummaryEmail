@@ -26,4 +26,4 @@ lxml~=6.2.0
 niquests~=3.21.2
 PyYAML~=6.0.3
 tzdata~=2026.6
-x-wr-timezone~=2.0.1
+x-wr-timezone~=3.0.0
