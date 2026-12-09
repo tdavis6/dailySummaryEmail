@@ -3,5 +3,5 @@
 # even though it works fine with it. Their other dependencies are listed in
 # requirements.txt.
 caldav~=3.7.0
-icalendar-searcher~=1.3.0
+icalendar-searcher~=1.4.0
 recurring-ical-events~=3.10.0
